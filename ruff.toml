@@ -1,0 +1,7 @@
+# El HTML embebido en web.py no se mide con el límite de línea de Python:
+# partir atributos de una etiqueta para caber en 88 columnas hace el markup
+# menos legible, no más.
+line-length = 88
+
+[lint.per-file-ignores]
+"web.py" = ["E501"]

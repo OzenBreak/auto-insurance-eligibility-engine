@@ -1,0 +1,6 @@
+reglas_carriers.py
+salida.txt
+reglas.json
+reglas_historial.json
+__pycache__/
+*.pyc
